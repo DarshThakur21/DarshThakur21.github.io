@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="430" height="265" viewBox="0 0 430 265" role="img">
+<title>Public repositories by primary language</title>
+<g font-family="Segoe UI,Arial,sans-serif" fill="#f7f8ff">
+<rect x="1" y="1" width="428" height="263" rx="16" fill="#121927" stroke="#30394d" stroke-width="2"/>
+<text x="22" y="34" font-family="Arial, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#f6f7ff">Primary languages</text>
+<text x="408" y="34" font-family="Arial, sans-serif" font-size="14" font-weight="500" text-anchor="end" fill="#b2bbd2">33 repos</text>
+<rect x="22" y="54" width="197" height="16" rx="2" fill="#9397ff"/>
+<rect x="22" y="88" width="10" height="10" rx="2" fill="#9397ff"/>
+<text x="43" y="98" font-family="Arial, sans-serif" font-size="14" font-weight="500" text-anchor="start" fill="#f6f7ff">Java</text>
+<text x="331" y="98" font-family="Arial, sans-serif" font-size="14" font-weight="600" text-anchor="end" fill="#f3f4ff">17</text>
+<text x="406" y="98" font-family="Arial, sans-serif" font-size="14" font-weight="500" text-anchor="end" fill="#b2bbd2">51.5%</text>
+<rect x="221" y="54" width="127" height="16" rx="2" fill="#fbd771"/>
+<rect x="22" y="112" width="10" height="10" rx="2" fill="#fbd771"/>
+<text x="43" y="122" font-family="Arial, sans-serif" font-size="14" font-weight="500" text-anchor="start" fill="#f6f7ff">JavaScript</text>
+<text x="331" y="122" font-family="Arial, sans-serif" font-size="14" font-weight="600" text-anchor="end" fill="#f3f4ff">11</text>
+<text x="406" y="122" font-family="Arial, sans-serif" font-size="14" font-weight="500" text-anchor="end" fill="#b2bbd2">33.3%</text>
+<rect x="350" y="54" width="21" height="16" rx="2" fill="#70dbbf"/>
+<rect x="22" y="136" width="10" height="10" rx="2" fill="#70dbbf"/>
+<text x="43" y="146" font-family="Arial, sans-serif" font-size="14" font-weight="500" text-anchor="start" fill="#f6f7ff">Jupyter Notebook</text>
+<text x="331" y="146" font-family="Arial, sans-serif" font-size="14" font-weight="600" text-anchor="end" fill="#f3f4ff">2</text>
+<text x="406" y="146" font-family="Arial, sans-serif" font-size="14" font-weight="500" text-anchor="end" fill="#b2bbd2">6.1%</text>
+<rect x="373" y="54" width="10" height="16" rx="2" fill="#67baff"/>
+<rect x="22" y="160" width="10" height="10" rx="2" fill="#67baff"/>
+<text x="43" y="170" font-family="Arial, sans-serif" font-size="14" font-weight="500" text-anchor="start" fill="#f6f7ff">TypeScript</text>
+<text x="331" y="170" font-family="Arial, sans-serif" font-size="14" font-weight="600" text-anchor="end" fill="#f3f4ff">1</text>
+<text x="406" y="170" font-family="Arial, sans-serif" font-size="14" font-weight="500" text-anchor="end" fill="#b2bbd2">3.0%</text>
+<rect x="385" y="54" width="10" height="16" rx="2" fill="#ff9a7a"/>
+<rect x="22" y="184" width="10" height="10" rx="2" fill="#ff9a7a"/>
+<text x="43" y="194" font-family="Arial, sans-serif" font-size="14" font-weight="500" text-anchor="start" fill="#f6f7ff">Yacc</text>
+<text x="331" y="194" font-family="Arial, sans-serif" font-size="14" font-weight="600" text-anchor="end" fill="#f3f4ff">1</text>
+<text x="406" y="194" font-family="Arial, sans-serif" font-size="14" font-weight="500" text-anchor="end" fill="#b2bbd2">3.0%</text>
+<rect x="397" y="54" width="10" height="16" rx="2" fill="#8791a6"/>
+<rect x="22" y="208" width="10" height="10" rx="2" fill="#8791a6"/>
+<text x="43" y="218" font-family="Arial, sans-serif" font-size="14" font-weight="500" text-anchor="start" fill="#f6f7ff">Unclassified</text>
+<text x="331" y="218" font-family="Arial, sans-serif" font-size="14" font-weight="600" text-anchor="end" fill="#f3f4ff">1</text>
+<text x="406" y="218" font-family="Arial, sans-serif" font-size="14" font-weight="500" text-anchor="end" fill="#b2bbd2">3.0%</text>
+<text x="22" y="246" font-family="Arial, sans-serif" font-size="12" font-weight="500" text-anchor="start" fill="#b2bbd2">Public repositories · Dec 2026</text>
+
+</g>
+</svg>

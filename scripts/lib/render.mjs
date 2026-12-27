@@ -233,9 +233,65 @@ export function renderSiteReadme(config) {
 }
 
 export function renderProfileReadme(config) {
-  const current = config.experience.jobs[0];
-  const selected = config.projects.items.filter(item => item.featured).slice(0, 4);
-  const credentials = config.proof.items.filter(item => item.url);
-  const repoRows = config.open_source.items.map(item => `| [${escapeMarkdown(item.name)}](${item.url}) | ${escapeMarkdown(item.summary)} | ${escapeMarkdown(item.language || '—')} |`).join('\n');
-  return `# Hi, I’m ${escapeMarkdown(config.person.name)}\n\n${escapeMarkdown(config.person.professional_headline)}. ${escapeMarkdown(config.hero.summary)}\n\n- I’m currently **${escapeMarkdown(current.role)}** at **${escapeMarkdown(current.company)}**.\n- I’m based in **${escapeMarkdown(config.person.location)}**.\n- My focus areas are ${config.person.focus_areas.map(item => `**${escapeMarkdown(item)}**`).join(', ')}.\n\n## Selected impact\n\n${config.impact_metrics.map(item => `- **${escapeMarkdown(item.value)}** ${escapeMarkdown(item.label)}`).join('\n')}\n\n## Selected work\n\n${selected.map(item => `- **${escapeMarkdown(item.name)}** — ${escapeMarkdown(item.summary)}${item.links[0] ? ` ([view](${item.links[0].url}))` : ''}`).join('\n')}\n${credentials.length ? `\n## Credentials\n\n${credentials.map(item => `- [${escapeMarkdown(item.name)}](${item.url})`).join('\n')}\n` : ''}\n## Open-source work\n\n<!-- TOP-REPOS:START -->\n| Repository | Description | Language |\n| --- | --- | --- |\n${repoRows}\n<!-- TOP-REPOS:END -->\n\n## Connect\n\n${config.contact.social_links.map(item => `- [${escapeMarkdown(item.name)}](${item.url})`).join('\n')}\n\n[View my portfolio](${config.site.base_url})\n`;
+  const {person, contact, site, projects} = config;
+  const base = site.base_url.replace(/\/$/, '');
+  const assets = base + '/assets';
+  const buttons = [
+    ['Portfolio', base + '/'],
+    ['LinkedIn', contact.social_links.find(link => link.name === 'LinkedIn')?.url],
+    ['Email', contact.email && `mailto:${contact.email}`],
+    ['Resume', `${assets}/Darsh-Thakur-Resume.pdf`]
+  ].filter(([,url]) => url).map(([label,url]) =>
+    `  <a href="${escapeHtml(url)}"><img alt="${label}" height="30" src="${assets}/profile/${label.toLowerCase()}.svg"></a>`
+  ).join('\n');
+
+  const rows = projects.items.filter(project => project.featured).map(project => {
+    const anchor = `${base}/#${project.id}`;
+    const image = new URL(project.media.src, base).href;
+    const sources = project.links.map(({label,url}) =>
+      `<a href="${escapeHtml(url)}">${escapeHtml(label)}</a>`
+    ).join(' · ');
+    const tools = (project.technologies || []).map(item => `<code>${escapeHtml(item)}</code>`).join(' ');
+    return `  <tr>
+    <td width="27%"><a href="${anchor}"><img src="${escapeHtml(image)}" alt="${escapeHtml(project.media.alt)}" width="240"></a></td>
+    <td>
+      <strong><a href="${anchor}">${escapeHtml(project.name)}</a></strong>${sources ? ` &nbsp;·&nbsp; ${sources}` : ''}<br>
+      ${escapeHtml(project.summary)}<br>
+      ${tools}
+    </td>
+  </tr>`;
+  }).join('\n');
+
+  return `<h1 align="center">Hi, I’m ${escapeHtml(person.name)}&nbsp;👋</h1>
+<p align="center"><strong>${escapeHtml(person.current_role)} at ${escapeHtml(person.organization)}</strong> &nbsp;·&nbsp; ${escapeHtml(person.location)}</p>
+
+<img align="right" width="28%" src="${assets}/workstation.png" alt="A pixel cat sleeping on my computer">
+
+I build **Java services** and **React Native apps**. I like working on problems that show up when a connection drops, a request arrives twice, or a service fails.
+
+- At work, I migrated seven modules from Java 8 to Java 17.
+- I built a Spring AI assistant that cut employee history lookups from minutes to seconds.
+- At home, I use old Android phones to host files and run local AI models.
+
+<br clear="right">
+
+<p align="center">
+${buttons}
+</p>
+
+## GitHub activity
+
+<p align="center">
+  <a href="https://github.com/${person.github_username}?tab=overview"><img src="${assets}/profile/activity.svg" alt="Contributions by month in 2026" width="385"></a>
+  <a href="https://github.com/${person.github_username}?tab=repositories"><img src="${assets}/profile/languages.svg" alt="Primary languages across my public repositories" width="385"></a>
+</p>
+
+## Selected projects
+
+<table>
+${rows}
+</table>
+
+[Explore the portfolio](${base}/#projects) &nbsp;·&nbsp; [Browse all repositories](https://github.com/${person.github_username}?tab=repositories)
+`;
 }

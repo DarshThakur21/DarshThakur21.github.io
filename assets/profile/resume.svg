@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="113" height="36" viewBox="0 0 113 36" role="img">
+<title>Resume</title>
+<g font-family="Segoe UI,Arial,sans-serif" fill="#f7f8ff">
+<rect width="113" height="36" rx="7" fill="#087b67"/>
+<g transform="translate(12 9) scale(.75)" fill="none" stroke="white" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M12 2v13m-5-5 5 5 5-5M3 16v5h18v-5"/></g>
+<text x="38" y="23" font-family="Arial, sans-serif" font-size="15" font-weight="600" text-anchor="start" fill="#f6f7ff">Resume</text>
+
+</g>
+</svg>

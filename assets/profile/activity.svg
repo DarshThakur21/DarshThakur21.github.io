@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="430" height="265" viewBox="0 0 430 265" role="img">
+<title>Monthly GitHub contributions in 2026</title>
+<g font-family="Segoe UI,Arial,sans-serif" fill="#f7f8ff">
+<rect x="1" y="1" width="428" height="263" rx="16" fill="#121927" stroke="#30394d" stroke-width="2"/>
+<text x="22" y="34" font-family="Arial, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#f6f7ff">Contributions</text>
+<text x="408" y="34" font-family="Arial, sans-serif" font-size="14" font-weight="500" text-anchor="end" fill="#b2bbd2">2026</text>
+<text x="22" y="78" font-family="Arial, sans-serif" font-size="34" font-weight="700" text-anchor="start" fill="#8aebcb">451</text>
+<text x="92" y="76" font-family="Arial, sans-serif" font-size="15" font-weight="500" text-anchor="start" fill="#b2bbd2">across GitHub</text>
+<path d="M22 113H408" stroke="#303c51" stroke-dasharray="3 4"/>
+<path d="M22 157H408" stroke="#303c51" stroke-dasharray="3 4"/>
+<path d="M22 201H408" stroke="#303c51" stroke-dasharray="3 4"/>
+<rect x="30" y="160" width="18" height="41" rx="3" fill="#63d9ba"/>
+<text x="39" y="154" font-family="Arial, sans-serif" font-size="12" font-weight="600" text-anchor="middle" fill="#cbf9ee">50</text>
+<text x="39" y="219" font-family="Arial, sans-serif" font-size="11" font-weight="500" text-anchor="middle" fill="#b2bbd2">Jan</text>
+<rect x="62" y="173" width="18" height="28" rx="3" fill="#63d9ba"/>
+<text x="71" y="167" font-family="Arial, sans-serif" font-size="12" font-weight="600" text-anchor="middle" fill="#cbf9ee">34</text>
+<text x="71" y="219" font-family="Arial, sans-serif" font-size="11" font-weight="500" text-anchor="middle" fill="#b2bbd2">Feb</text>
+<rect x="94" y="115" width="18" height="86" rx="3" fill="#63d9ba"/>
+<text x="103" y="109" font-family="Arial, sans-serif" font-size="12" font-weight="600" text-anchor="middle" fill="#cbf9ee">104</text>
+<text x="103" y="219" font-family="Arial, sans-serif" font-size="11" font-weight="500" text-anchor="middle" fill="#b2bbd2">Mar</text>
+<rect x="126" y="178" width="18" height="23" rx="3" fill="#63d9ba"/>
+<text x="135" y="172" font-family="Arial, sans-serif" font-size="12" font-weight="600" text-anchor="middle" fill="#cbf9ee">28</text>
+<text x="135" y="219" font-family="Arial, sans-serif" font-size="11" font-weight="500" text-anchor="middle" fill="#b2bbd2">Apr</text>
+<rect x="158" y="188" width="18" height="13" rx="3" fill="#63d9ba"/>
+<text x="167" y="182" font-family="Arial, sans-serif" font-size="12" font-weight="600" text-anchor="middle" fill="#cbf9ee">16</text>
+<text x="167" y="219" font-family="Arial, sans-serif" font-size="11" font-weight="500" text-anchor="middle" fill="#b2bbd2">May</text>
+<rect x="190" y="176" width="18" height="25" rx="3" fill="#63d9ba"/>
+<text x="199" y="170" font-family="Arial, sans-serif" font-size="12" font-weight="600" text-anchor="middle" fill="#cbf9ee">30</text>
+<text x="199" y="219" font-family="Arial, sans-serif" font-size="11" font-weight="500" text-anchor="middle" fill="#b2bbd2">Jun</text>
+<rect x="222" y="172" width="18" height="29" rx="3" fill="#63d9ba"/>
+<text x="231" y="166" font-family="Arial, sans-serif" font-size="12" font-weight="600" text-anchor="middle" fill="#cbf9ee">35</text>
+<text x="231" y="219" font-family="Arial, sans-serif" font-size="11" font-weight="500" text-anchor="middle" fill="#b2bbd2">Jul</text>
+<rect x="254" y="159" width="18" height="42" rx="3" fill="#63d9ba"/>
+<text x="263" y="153" font-family="Arial, sans-serif" font-size="12" font-weight="600" text-anchor="middle" fill="#cbf9ee">51</text>
+<text x="263" y="219" font-family="Arial, sans-serif" font-size="11" font-weight="500" text-anchor="middle" fill="#b2bbd2">Aug</text>
+<rect x="286" y="152" width="18" height="49" rx="3" fill="#63d9ba"/>
+<text x="295" y="146" font-family="Arial, sans-serif" font-size="12" font-weight="600" text-anchor="middle" fill="#cbf9ee">59</text>
+<text x="295" y="219" font-family="Arial, sans-serif" font-size="11" font-weight="500" text-anchor="middle" fill="#b2bbd2">Sep</text>
+<rect x="318" y="194" width="18" height="7" rx="3" fill="#63d9ba"/>
+<text x="327" y="188" font-family="Arial, sans-serif" font-size="12" font-weight="600" text-anchor="middle" fill="#cbf9ee">8</text>
+<text x="327" y="219" font-family="Arial, sans-serif" font-size="11" font-weight="500" text-anchor="middle" fill="#b2bbd2">Oct</text>
+<rect x="350" y="175" width="18" height="26" rx="3" fill="#63d9ba"/>
+<text x="359" y="169" font-family="Arial, sans-serif" font-size="12" font-weight="600" text-anchor="middle" fill="#cbf9ee">31</text>
+<text x="359" y="219" font-family="Arial, sans-serif" font-size="11" font-weight="500" text-anchor="middle" fill="#b2bbd2">Nov</text>
+<rect x="382" y="197" width="18" height="4" rx="3" fill="#63d9ba"/>
+<text x="391" y="191" font-family="Arial, sans-serif" font-size="12" font-weight="600" text-anchor="middle" fill="#cbf9ee">5</text>
+<text x="391" y="219" font-family="Arial, sans-serif" font-size="11" font-weight="500" text-anchor="middle" fill="#b2bbd2">Dec</text>
+<text x="22" y="246" font-family="Arial, sans-serif" font-size="12" font-weight="500" text-anchor="start" fill="#b2bbd2">Public calendar through 27 Dec 2026</text>
+
+</g>
+</svg>
