@@ -236,6 +236,7 @@ export function renderProfileReadme(config) {
   const {person, contact, site, projects} = config;
   const base = site.base_url.replace(/\/$/, '');
   const assets = base + '/assets';
+  const stats = `https://raw.githubusercontent.com/${person.github_username}/${person.github_username}/main/stats`;
   const buttons = [
     ['Portfolio', base + '/'],
     ['LinkedIn', contact.social_links.find(link => link.name === 'LinkedIn')?.url],
@@ -282,8 +283,8 @@ ${buttons}
 ## GitHub activity
 
 <p align="center">
-  <a href="https://github.com/${person.github_username}?tab=overview"><img src="${assets}/profile/activity.svg" alt="Contributions by month in 2026" width="385"></a>
-  <a href="https://github.com/${person.github_username}?tab=repositories"><img src="${assets}/profile/languages.svg" alt="Primary languages across my public repositories" width="385"></a>
+  <a href="https://github.com/${person.github_username}?tab=overview"><img src="${stats}/activity.svg" alt="Monthly GitHub contributions over the last 12 months" width="385"></a>
+  <a href="https://github.com/${person.github_username}?tab=repositories"><img src="${stats}/languages.svg" alt="Primary languages across my public repositories" width="385"></a>
 </p>
 
 ## Selected projects
