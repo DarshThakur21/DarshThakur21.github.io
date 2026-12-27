@@ -1,0 +1,359 @@
+{
+  "$schema": "./config.schema.json",
+  "schema_version": 2,
+  "site": {
+    "base_url": "https://darshthakur21.github.io",
+    "language": "en",
+    "seo": {
+      "title": "Darsh Thakur | Software Engineer in Pune",
+      "description": "Software engineer at YASH Technologies in Pune. Explore my work on offline QR payments, observability, AI assistants and a phone-powered home server.",
+      "keywords": [
+        "Java",
+        "Spring Boot",
+        "Kafka",
+        "gRPC",
+        "PostgreSQL",
+        "React Native",
+        "TypeScript",
+        "Python"
+      ],
+      "og_image": "https://darshthakur21.github.io/assets/workstation.png",
+      "og_image_alt": "Pixel art of a sleeping orange cat on a smiling desktop computer"
+    }
+  },
+  "person": {
+    "name": "Darsh Thakur",
+    "professional_headline": "Software Engineer",
+    "current_role": "Software Engineer",
+    "organization": "YASH Technologies",
+    "location": "Pune, India",
+    "avatar": "assets/workstation.png",
+    "github_username": "DarshThakur21",
+    "focus_areas": [
+      "distributed systems",
+      "mobile development",
+      "applied AI",
+      "self-hosting"
+    ],
+    "languages": [
+      "English"
+    ]
+  },
+  "hero": {
+    "heading": "Darsh Thakur",
+    "summary": "I build backend systems and mobile apps. My recent projects include an offline payment wallet and a home lab that runs on old phones.",
+    "primary_cta": {
+      "label": "View projects",
+      "url": "#projects"
+    },
+    "secondary_cta": {
+      "label": "GitHub",
+      "url": "https://github.com/DarshThakur21"
+    }
+  },
+  "impact_metrics": [
+    {
+      "value": "7",
+      "label": "Java modules migrated to Java 17"
+    },
+    {
+      "value": "Up to 30%",
+      "label": "performance improvement for John Deere Parts"
+    }
+  ],
+  "navigation": [
+    {
+      "label": "Projects",
+      "target": "projects"
+    },
+    {
+      "label": "Experience",
+      "target": "experience"
+    },
+    {
+      "label": "Skills",
+      "target": "skills"
+    },
+    {
+      "label": "Contact",
+      "target": "contact"
+    }
+  ],
+  "projects": {
+    "title": "Selected projects",
+    "items": [
+      {
+        "id": "smart-upi",
+        "name": "Smart UPI",
+        "date": "2026",
+        "summary": "A mobile wallet that lets you pay by QR code while offline and settles the payment when you reconnect.",
+        "featured": true,
+        "links": [
+          {
+            "label": "Mobile app",
+            "url": "https://github.com/DarshThakur21/-Upi-wallet-Mobile-App"
+          },
+          {
+            "label": "Backend services",
+            "url": "https://github.com/Smart-upi-system"
+          }
+        ],
+        "role": "Mobile & backend",
+        "technologies": [
+          "React Native",
+          "Spring Boot",
+          "Kafka",
+          "PostgreSQL"
+        ],
+        "challenge": "How can two phones exchange a payment when neither has a connection?",
+        "actions": [
+          "I let users set aside up to ₹300 while online. The app then creates a signed QR voucher and records it in SQLite.",
+          "The receiving phone keeps the payment pending until it can submit the voucher. The server settles it in one PostgreSQL transaction and rejects duplicates."
+        ],
+        "outcomes": [
+          "A retry returns the original receipt. Unused funds return to the wallet when the voucher expires."
+        ],
+        "media": {
+          "src": "assets/projects/upi.png",
+          "alt": "A QR wallet on a phone between two rupee coins",
+          "fit": "cover"
+        }
+      },
+      {
+        "id": "watchlog",
+        "name": "Watchlog",
+        "date": "2026",
+        "summary": "A log search and monitoring platform that puts service errors, health checks and resource usage in one dashboard.",
+        "featured": true,
+        "links": [
+          {
+            "label": "Backend",
+            "url": "https://github.com/DarshThakur21/watchlog"
+          },
+          {
+            "label": "Dashboard",
+            "url": "https://github.com/DarshThakur21/watchlog-frontend"
+          },
+          {
+            "label": "Logback appender",
+            "url": "https://github.com/DarshThakur21/watchlog-appender-maven-dependecy"
+          }
+        ],
+        "role": "Observability",
+        "technologies": [
+          "Java",
+          "Kafka",
+          "Elasticsearch",
+          "React"
+        ],
+        "challenge": "Which service failed, and what was happening on that instance at the time?",
+        "actions": [
+          "I wrote a Logback appender that queues up to 10,000 events and sends them through Kafka to Elasticsearch.",
+          "A collector tracks five resource metrics per instance. Four workers probe service health every 30 seconds."
+        ],
+        "outcomes": [
+          "I can filter logs by service, severity or keyword and compare the results with resource charts. Checkpoints let the collector resume log replay after an interruption."
+        ],
+        "media": {
+          "src": "assets/projects/watchlog.png",
+          "alt": "Two windows showing log streams and a live health chart",
+          "fit": "cover"
+        }
+      },
+      {
+        "id": "projectport",
+        "name": "ProjectPort",
+        "date": "2026",
+        "summary": "An AI assistant that answers questions about my work and cites the résumé page or project document behind each answer.",
+        "featured": true,
+        "links": [],
+        "role": "AI & search",
+        "technologies": [
+          "Python",
+          "FastAPI",
+          "Chroma",
+          "Groq"
+        ],
+        "challenge": "Can a reader ask a specific question about a project and check the answer against my notes?",
+        "actions": [
+          "I split documents into overlapping passages, embed them locally with MiniLM and store the vectors in Chroma.",
+          "For each question, FastAPI retrieves up to five matches and passes those passages to Groq. The previous question gives follow-ups context."
+        ],
+        "outcomes": [
+          "The response points back to the source file and, for PDFs, the page number. Readers can check exactly where an answer came from."
+        ],
+        "media": {
+          "src": "assets/projects/ai.png",
+          "alt": "A small robot searching two documents",
+          "fit": "cover"
+        }
+      },
+      {
+        "id": "android-home-lab",
+        "name": "Android Home Lab",
+        "date": "2026",
+        "summary": "A home server built from spare Android phones, with shared storage, local AI and a single web dashboard.",
+        "featured": true,
+        "links": [],
+        "role": "Home lab & shared storage",
+        "technologies": [
+          "Android",
+          "Termux",
+          "WebDAV",
+          "Python"
+        ],
+        "challenge": "Could I keep files and small apps available at home while my laptop was switched off?",
+        "actions": [
+          "I designed a four-phone lab around a Samsung HTTPS gateway. It serves a dashboard and shared files over WebDAV, with access to storage on a Realme phone.",
+          "The Realme runs a local language model. I built a Python chat app with SQLite for the Oppo and set aside a Vivo for monitoring."
+        ],
+        "outcomes": [
+          "One address on my home network brings together file uploads, shared folders and chat. The chat app can ask a second model to review the first response."
+        ],
+        "media": {
+          "src": "assets/projects/lab.png",
+          "alt": "Two phones connected to a stack of servers over Wi-Fi",
+          "fit": "cover"
+        }
+      }
+    ]
+  },
+  "experience": {
+    "title": "Experience",
+    "visible_count": 3,
+    "jobs": [
+      {
+        "company": "YASH Technologies",
+        "role": "Software Engineer",
+        "date": "Jun 2025 – Present",
+        "responsibilities": [
+          "Migrated seven John Deere modules from Java 8 to Java 17 and fixed about 500 security issues across the applications.",
+          "Replaced Axis SOAP with an HTTP integration for John Deere Parts, improving performance by up to 30% for US and European dealers.",
+          "Built Talent Track with Spring Boot and MySQL. Its Spring AI assistant cut employee history lookups from 2–4 minutes to seconds."
+        ]
+      },
+      {
+        "company": "Accelirate Inc.",
+        "role": "Automation Developer Intern",
+        "date": "Feb 2025 – May 2025",
+        "responsibilities": []
+      },
+      {
+        "company": "Ecode Networks",
+        "role": "Software Developer Intern",
+        "date": "Oct 2024 – Feb 2025",
+        "responsibilities": [
+          "Built Scholars AI to generate quizzes and analyze student performance. I also developed a firewall analyzer that flags configuration gaps for Strategix-IQ."
+        ]
+      }
+    ]
+  },
+  "proof": {
+    "title": "Skills",
+    "items": [
+      {
+        "name": "Backend",
+        "tools": [
+          "Java",
+          "Spring Boot",
+          "Hibernate",
+          "REST APIs",
+          "gRPC",
+          "Kafka"
+        ]
+      },
+      {
+        "name": "Web & mobile",
+        "tools": [
+          "TypeScript",
+          "React",
+          "Angular",
+          "React Native",
+          "Expo"
+        ]
+      },
+      {
+        "name": "Data",
+        "tools": [
+          "PostgreSQL",
+          "MySQL",
+          "Redis",
+          "Elasticsearch",
+          "TimescaleDB"
+        ]
+      },
+      {
+        "name": "AI",
+        "tools": [
+          "Python",
+          "FastAPI",
+          "Chroma",
+          "Spring AI"
+        ]
+      },
+      {
+        "name": "Infrastructure",
+        "tools": [
+          "Docker",
+          "Nginx",
+          "GitHub Actions",
+          "Maven",
+          "JUnit 5",
+          "Mockito"
+        ]
+      }
+    ],
+    "education": [
+      "B.Tech in Computer Science & Engineering",
+      "MIT ADT University, Pune · 2021 – 2025 · GPA 8.05",
+      "Fundamentals of Accelerated Computing with CUDA C/C++"
+    ]
+  },
+  "open_source": {
+    "title": "More on GitHub",
+    "items": [
+      {
+        "name": "E-gen",
+        "summary": "An AI email assistant with a React app and a Gmail browser extension.",
+        "url": "https://github.com/DarshThakur21/E-gen",
+        "language": "Java"
+      },
+      {
+        "name": "Sign2Speech",
+        "summary": "Notebooks for training a sign recognition model and testing speech output with a camera.",
+        "url": "https://github.com/DarshThakur21/Sign2speech-",
+        "language": "Jupyter Notebook"
+      },
+      {
+        "name": "UPI transaction service",
+        "summary": "The service that orchestrates payments across the wallet platform.",
+        "url": "https://github.com/Smart-upi-system/transaction-service",
+        "language": "Java"
+      }
+    ]
+  },
+  "contact": {
+    "heading": "Get in touch",
+    "summary": "Have a question about my work or a project in mind?",
+    "primary_cta": {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/darsh-thakur-2106d/"
+    },
+    "social_links": [
+      {
+        "name": "GitHub",
+        "url": "https://github.com/DarshThakur21"
+      },
+      {
+        "name": "LinkedIn",
+        "url": "https://www.linkedin.com/in/darsh-thakur-2106d"
+      }
+    ],
+    "email": "thakurdarsh21@gmail.com"
+  },
+  "footer": {
+    "copyright": "Darsh Thakur",
+    "show_built_with": false,
+    "built_with_text": "Built with vanilla JavaScript"
+  }
+}
