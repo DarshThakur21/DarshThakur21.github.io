@@ -1,6 +1,6 @@
 # Darsh Thakur · Portfolio
 
-I build AI agents in Python, train vision models to recognize hand signs, and connect React Native apps to Java microservices.
+I build backend systems and mobile apps. My recent projects include an offline payment wallet, a home lab that runs on old phones, and AI agents in Python.
 
 The site features Personal Agentz, Smart UPI, Sign2Speech, Watchlog, ProjectPort and a four-phone home lab. Edit [config.json](config.json) for the portfolio and GitHub profile. The résumé, pixel art and local fonts live in [assets](assets).
 

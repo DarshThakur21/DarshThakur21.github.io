@@ -48,7 +48,7 @@
   },
   "hero": {
     "heading": "Darsh Thakur",
-    "summary": "I build AI agents in Python, train vision models to recognize hand signs, and connect React Native apps to Java microservices.",
+    "summary": "I build backend systems and mobile apps. My recent projects include an offline payment wallet, a home lab that runs on old phones, and AI agents in Python.",
     "primary_cta": {
       "label": "View projects",
       "url": "#projects"
