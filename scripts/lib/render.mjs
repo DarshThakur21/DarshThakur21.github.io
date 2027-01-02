@@ -268,11 +268,11 @@ export function renderProfileReadme(config) {
 
 <img align="right" width="28%" src="${assets}/workstation.png" alt="A pixel cat sleeping on my computer">
 
-I build **Java services** and **React Native apps**. I like working on problems that show up when a connection drops, a request arrives twice, or a service fails.
+${escapeMarkdown(config.hero.summary)}
 
-- At work, I migrated seven modules from Java 8 to Java 17.
-- I built a Spring AI assistant that cut employee history lookups from minutes to seconds.
-- At home, I use old Android phones to host files and run local AI models.
+- In **Personal Agentz**, I use LangGraph to pause file operations for review and resume them after approval.
+- For **Sign2Speech**, I used transfer learning to train a 29-class hand sign classifier with TensorFlow and VGG16.
+- At **YASH Technologies**, I built a Spring AI assistant that cut employee history lookups from 2–4 minutes to seconds.
 
 <br clear="right">
 

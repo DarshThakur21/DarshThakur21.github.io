@@ -6,16 +6,21 @@
     "language": "en",
     "seo": {
       "title": "Darsh Thakur | Software Engineer in Pune",
-      "description": "Software engineer at YASH Technologies in Pune. Explore my work on offline QR payments, observability, AI assistants and a phone-powered home server.",
+      "description": "Darsh Thakur, software engineer in Pune. Explore Python AI agents, computer vision, Java microservices and offline payments with React Native.",
       "keywords": [
+        "Python",
+        "Applied AI",
+        "Machine learning",
+        "LangGraph",
+        "Computer vision",
         "Java",
         "Spring Boot",
+        "Microservices",
         "Kafka",
         "gRPC",
         "PostgreSQL",
         "React Native",
-        "TypeScript",
-        "Python"
+        "TypeScript"
       ],
       "og_image": "https://darshthakur21.github.io/assets/workstation.png",
       "og_image_alt": "Pixel art of a sleeping orange cat on a smiling desktop computer"
@@ -30,9 +35,11 @@
     "avatar": "assets/workstation.png",
     "github_username": "DarshThakur21",
     "focus_areas": [
+      "AI agents",
+      "machine learning",
+      "computer vision",
       "distributed systems",
       "mobile development",
-      "applied AI",
       "self-hosting"
     ],
     "languages": [
@@ -41,7 +48,7 @@
   },
   "hero": {
     "heading": "Darsh Thakur",
-    "summary": "I build backend systems and mobile apps. My recent projects include an offline payment wallet and a home lab that runs on old phones.",
+    "summary": "I build AI agents in Python, train vision models to recognize hand signs, and connect React Native apps to Java microservices.",
     "primary_cta": {
       "label": "View projects",
       "url": "#projects"
@@ -83,10 +90,49 @@
     "title": "Selected projects",
     "items": [
       {
+        "id": "personal-agentz",
+        "name": "Personal Agentz",
+        "date": "2026 – Present",
+        "summary": "I’m building an AI widget for PC and mobile. Its Python agents check system usage, find duplicate files and ask before moving them.",
+        "featured": true,
+        "links": [
+          {
+            "label": "System agent",
+            "url": "https://github.com/Personal-Agentz/system-agentz"
+          },
+          {
+            "label": "File agent",
+            "url": "https://github.com/Personal-Agentz/File-agentz"
+          }
+        ],
+        "role": "AI agents & desktop automation",
+        "technologies": [
+          "Python",
+          "LangGraph",
+          "LangChain",
+          "LLM tool calling",
+          "Human-in-the-loop",
+          "Pydantic"
+        ],
+        "challenge": "How can I ask what’s filling my drive and decide what to move before anything changes?",
+        "actions": [
+          "I built two Python agents. The system agent checks CPU, memory and disk usage. The file agent searches folders and identifies duplicates. A language model selects tools based on the question.",
+          "Pydantic validates the tool arguments. LangGraph pauses a proposed move so I can review the source and destination. On approval, the agent checks both paths again before it acts."
+        ],
+        "outcomes": [
+          "I can run the agents from the command line today. I’m designing desktop and Android widgets around the same approval flow."
+        ],
+        "media": {
+          "src": "assets/projects/agentz.png",
+          "alt": "A desktop assistant and a phone showing a file approval prompt",
+          "fit": "cover"
+        }
+      },
+      {
         "id": "smart-upi",
         "name": "Smart UPI",
         "date": "2026",
-        "summary": "A mobile wallet that lets you pay by QR code while offline and settles the payment when you reconnect.",
+        "summary": "A QR wallet backed by seven Spring Boot microservices. You can pay offline and settle the transfer when you reconnect.",
         "featured": true,
         "links": [
           {
@@ -102,13 +148,18 @@
         "technologies": [
           "React Native",
           "Spring Boot",
+          "Microservices",
           "Kafka",
-          "PostgreSQL"
+          "PostgreSQL",
+          "gRPC",
+          "Saga orchestration",
+          "Idempotency"
         ],
         "challenge": "How can two phones exchange a payment when neither has a connection?",
         "actions": [
           "I let users set aside up to ₹300 while online. The app then creates a signed QR voucher and records it in SQLite.",
-          "The receiving phone keeps the payment pending until it can submit the voucher. The server settles it in one PostgreSQL transaction and rejects duplicates."
+          "The receiving phone keeps the payment pending until it can submit the voucher. The server settles it in one PostgreSQL transaction and rejects duplicates.",
+          "I used gRPC for direct calls between services and Kafka to coordinate the steps of a payment saga. Redis caches the result of each request for 24 hours so retries can reuse it."
         ],
         "outcomes": [
           "A retry returns the original receipt. Unused funds return to the wallet when the voucher expires."
@@ -116,6 +167,41 @@
         "media": {
           "src": "assets/projects/upi.png",
           "alt": "A QR wallet on a phone between two rupee coins",
+          "fit": "cover"
+        }
+      },
+      {
+        "id": "sign2speech",
+        "name": "Sign2Speech",
+        "date": "2024",
+        "summary": "A webcam prototype that recognizes individual hand signs, combines them into text and reads it aloud.",
+        "featured": true,
+        "links": [
+          {
+            "label": "Model notebooks",
+            "url": "https://github.com/DarshThakur21/Sign2speech-"
+          }
+        ],
+        "role": "Computer vision & machine learning",
+        "technologies": [
+          "Python",
+          "TensorFlow",
+          "OpenCV",
+          "VGG16",
+          "Transfer learning",
+          "Text-to-speech"
+        ],
+        "challenge": "How do I turn a hand sign in a webcam frame into a spoken word?",
+        "actions": [
+          "I used VGG16 with pretrained ImageNet weights to extract visual features. I froze the base layers and trained a new classifier to distinguish 29 classes.",
+          "In the webcam prototype, OpenCV crops the hand region, reduces noise and applies thresholding before a Keras model predicts a label."
+        ],
+        "outcomes": [
+          "The prototype collects recognized characters into text, then uses gTTS to generate speech and Pygame to play it back."
+        ],
+        "media": {
+          "src": "assets/projects/sign2speech.png",
+          "alt": "A hand sign in a camera frame beside a speech waveform",
           "fit": "cover"
         }
       },
@@ -144,7 +230,10 @@
           "Java",
           "Kafka",
           "Elasticsearch",
-          "React"
+          "React",
+          "Logback",
+          "Checkpointed replay",
+          "Time-series metrics"
         ],
         "challenge": "Which service failed, and what was happening on that instance at the time?",
         "actions": [
@@ -172,7 +261,10 @@
           "Python",
           "FastAPI",
           "Chroma",
-          "Groq"
+          "Groq",
+          "RAG",
+          "MiniLM embeddings",
+          "Vector search"
         ],
         "challenge": "Can a reader ask a specific question about a project and check the answer against my notes?",
         "actions": [
@@ -200,11 +292,13 @@
           "Android",
           "Termux",
           "WebDAV",
-          "Python"
+          "Python",
+          "Nginx reverse proxy",
+          "Local LLM inference"
         ],
         "challenge": "Could I keep files and small apps available at home while my laptop was switched off?",
         "actions": [
-          "I designed a four-phone lab around a Samsung HTTPS gateway. It serves a dashboard and shared files over WebDAV, with access to storage on a Realme phone.",
+          "I set up Nginx on a Samsung phone as the HTTPS gateway for a four-phone lab. It serves a dashboard and shared files over WebDAV, with access to storage on a Realme phone.",
           "The Realme runs a local language model. I built a Python chat app with SQLite for the Oppo and set aside a Vivo for monitoring."
         ],
         "outcomes": [
@@ -252,10 +346,26 @@
     "title": "Skills",
     "items": [
       {
+        "name": "AI & ML",
+        "tools": [
+          "Python",
+          "TensorFlow",
+          "OpenCV",
+          "Transfer learning",
+          "LangGraph",
+          "LangChain",
+          "RAG",
+          "Chroma",
+          "Spring AI"
+        ]
+      },
+      {
         "name": "Backend",
         "tools": [
           "Java",
           "Spring Boot",
+          "Microservices",
+          "FastAPI",
           "Hibernate",
           "REST APIs",
           "gRPC",
@@ -280,15 +390,6 @@
           "Redis",
           "Elasticsearch",
           "TimescaleDB"
-        ]
-      },
-      {
-        "name": "AI",
-        "tools": [
-          "Python",
-          "FastAPI",
-          "Chroma",
-          "Spring AI"
         ]
       },
       {
@@ -317,12 +418,6 @@
         "summary": "An AI email assistant with a React app and a Gmail browser extension.",
         "url": "https://github.com/DarshThakur21/E-gen",
         "language": "Java"
-      },
-      {
-        "name": "Sign2Speech",
-        "summary": "Notebooks for training a sign recognition model and testing speech output with a camera.",
-        "url": "https://github.com/DarshThakur21/Sign2speech-",
-        "language": "Jupyter Notebook"
       },
       {
         "name": "UPI transaction service",

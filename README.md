@@ -1,6 +1,8 @@
 # Darsh Thakur · Portfolio
 
-The site features Smart UPI, Watchlog, ProjectPort and a four-phone home lab. Edit [config.json](config.json) for portfolio content. The résumé, pixel art and local fonts live in [assets](assets).
+I build AI agents in Python, train vision models to recognize hand signs, and connect React Native apps to Java microservices.
+
+The site features Personal Agentz, Smart UPI, Sign2Speech, Watchlog, ProjectPort and a four-phone home lab. Edit [config.json](config.json) for the portfolio and GitHub profile. The résumé, pixel art and local fonts live in [assets](assets).
 
 ## Local preview
 
